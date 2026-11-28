@@ -13,7 +13,7 @@
                 <p class="company-name"> Getpayed Technology Solutions Ltd </p>
                 <p class="company-description"> I worked at Getpayed, a fintech company based in Lagos, Nigeria, as a Frontend Intern. I was commissioned to build a petty cash voucher system web app for the finance team of the company for seamless payment approvals.</p>
                 <p class="section-title"> My Projects </p>
-                <p class="project-name"> Petty Cash Voucher(PCV) system </p>
+                <p class="project-name"> Petty Cash Voucher(PCV) system - <a href="https://voucher-system-client.netlify.app" target="_blank" class="contact-link">https://voucher-system-client.netlify.app</a></p>
                 <p class="project-description"> This is a web application that provides a documented and trackable medium for managing petty cash payments. It serves as a communication tool between employees of an organization and the finance department. Vouchers are approved/declined by department managers and are processed/rejected by members of the finance department. </p>
                 <p class="section-title"> Tech Stack </p>
                 <p class="tech-stack"> Vue, TypeScript, JavaScript, Custom CSS, Node.js, Nuxt.js, MongoDB </p>
