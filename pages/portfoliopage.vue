@@ -8,7 +8,7 @@
             <div class="content-wrapper">
                 <p class="name"> Igbinosa Olivia </p>
                 <p class="title"> Full Stack Developer </p>
-                <p class="bio"> I am a full stack developer based in Lagos, Nigeria. I love to build and deploy web apps - design the frontend view and structure the database for the backend. When an idea clicks in my head or I see one online that captures my interest, I begin to think of how to build it! </p>
+                <p class="bio"> I am a full stack developer based in Lagos, Nigeria. I love to build and deploy web apps - design the frontend view and structure the database for the backend. When an idea occurs to me or I see one online that captures my interest, I begin to think of how to build it! </p>
                 <p class="section-title"> Career Entries </p>
                 <p class="company-name"> Getpayed Technology Solutions Ltd </p>
                 <p class="company-description"> I worked at Getpayed, a fintech company based in Lagos, Nigeria, as a Frontend Intern. I was commissioned to build a petty cash voucher system web app for the finance team of the company for seamless payment approvals.</p>
@@ -21,7 +21,7 @@
                 <ul class="contact-list">
                     <li> Email - <a href="mailto:igbinosaolivia6@gmail.com" class="contact-link">igbinosaolivia6@gmail.com</a></li>
                     <li> GitHub - <a href="https://github.com/oliviaigbinosa" target="_blank" class="contact-link">https://github.com/oliviaigbinosa</a></li>
-                    <li> LinkedLn - <a href="https://www.linkedin.com/in/olivia-igbinosa-158a95347/" target="_blank" class="contact-link">https://www.linkedin.com/in/olivia-igbinosa-158a95347/</a></li>
+                    <li> Linkedln - <a href="https://www.linkedin.com/in/olivia-igbinosa-158a95347/" target="_blank" class="contact-link">https://www.linkedin.com/in/olivia-igbinosa-158a95347/</a></li>
                 </ul>
             </div>
         </div>
